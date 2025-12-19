@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Moderation</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            text-align: center; /* Centers text elements like h1, h2, etc. */
+        }
+        h1 {
+            color: #4caf50; /* Sets the color of h1 elements */
+        }
+        p {
+            font-size: 25px;
+        }
+        #a{
+            text-align: end;
+        }
+        h2{
+            color: #4caf50; /* Sets the color of h1 elements */
+        }
+        h3{
+            color: #4caf50; /* Sets the color of h1 elements */
+        }
+        img {
+            display: block; /* Makes img a block element */
+            margin: 0 auto; /* Centers the block element horizontally */
+            width: 50px; /* Sets the width of the image */
+            height: 50px; /* Sets the height of the image */
+        }
+        #container {
+            text-align: left; /* Aligns the text inside the container to the left */
+            display: inline-block; /* Makes the container an inline block for centering */
+            margin: 0 auto; /* Centers the inline block element */
+            text-align: left; /* Ensures text within the container is aligned to the left */
+        }
+        .center-link {
+            display: block;
+            text-align: center;
+            margin: 20px 0; /* Add some space above and below the link */
+        }
+        .center-link a {
+            text-decoration: none;
+            color: #4caf50; /* Or any color you prefer */
+            font-size: 20px; /* Adjust the font size as needed */
+        }
+        ul {
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: #343a40;
+        }
+        ul li {
+            margin-bottom: 10px;
+        }
+        .btn-custom {
+            margin-top: 30px;
+            padding: 10px 20px;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #4caf50, #2196f3);
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+        .btn-custom:hover {
+            background: linear-gradient(90deg, #2196f3, #4caf50);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-primary">
+        <a class="navbar-brand text-white" href="/">Content Moderation</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link text-white" href="/about">About</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h1>Department of Artificial Intelligence And Machine learning</h1>
+    <img src="/static/clg.png" alt="" width="50" height="50">
+    <div id="container">
+        <h2>Content Moderation</h2>
+        
+        <div class="about-section">
+           
+            <p>
+                The Content Moderation Using Rnn and Cnn tackles the growing challenge of managing inappropriate content on digital platforms. Harmful imagery, such as depictions of weapons and hate content, poses significant risks to public safety, fuels violence, and tarnishes the reputation of online platforms. Traditional manual moderation methods struggle with scalability, consistency, and human biases, making them inadequate for handling the massive influx of user-generated content. This project employs a deep learning-based framework to efficiently and accurately detect and classify inappropriate content, addressing these critical issues.
+Utilizing advanced models like InceptionV3, ResNet152V2, and BERT, the system provides multimodal content analysis, combining convolutional neural networks (CNNs) for image classification and transformer-based language models for text analysis. The automated system delivers real-time detection capabilities, seamlessly integrating into existing workflows to reduce reliance on human moderators while ensuring consistent, unbiased results. Scalable and efficient, the system is designed to handle high volumes of user-generated content, making it ideal for platforms with large user bases. By offering a robust solution to identify harmful content, this project helps digital platforms maintain safe and trustworthy environments, meeting legal and ethical standards with ease.
+            </p>
+            <h3>Key Features:</h3>
+            <ul>
+                <li>Image analysis for detecting weapon-related content.</li>
+                <li>Text analysis for identifying hate speech using state-of-the-art models like BERT.</li>
+                <li>User-friendly interface for uploading and reviewing results.</li>
+            </ul>
+            <h3>Technologies Used:</h3>
+            <ul>
+                <li><strong>InceptionV3:</strong> A pre-trained convolutional neural network model for image classification.</li>
+                <li><strong>BERT:</strong> A cutting-edge transformer model for natural language understanding.</li>
+                <li><strong>Flask:</strong> A lightweight web framework for seamless integration of machine learning models.</li>
+            </ul>
+            <p>
+                This project is designed to provide robust and reliable content moderation solutions for individuals and organizations.
+                If you have any questions or need assistance, please reach out to us through the Contact page.
+            </p>
+            
+        </div>
+    </div>
+
+
+    <h2>TEAM MEMBERS</h2>
+    <h3>4JN21AI012   Bhuvan.S.M</h3>
+    <h3>4JN21AI045   Shanavi.V</h3>
+    <h3>4JN21AI047   Shreya.M.K</h3>
+    <h3>4JN21AI051   Sujal.D.Silva</h3>
+    <hr><hr><hr>
+    <div class="center-link">
+        <a href="/" class="btn btn-custom">
+            <i class="fas fa-home"></i> Back to Home
+        </a>
+    </div>
+    <footer>
+        &copy; 2024 Content Moderation App.
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
+

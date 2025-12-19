@@ -1,0 +1,94 @@
+<!-- Updated result.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weapon Detection Result</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            margin-top: 100px;
+        }
+        .result-card {
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(135deg, #ffffff, #f8f9fa);
+        }
+        h1 {
+            font-weight: bold;
+            font-size: 2.5em;
+            color: #343a40;
+        }
+        h3 {
+            font-size: 1.5em;
+            color: #343a40;
+        }
+        .result-text {
+            font-size: 2em;
+            font-weight: bold;
+            color: #4caf50;
+        }
+        .btn-custom {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #4caf50, #2196f3);
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+        .btn-custom:hover {
+            background: linear-gradient(90deg, #2196f3, #4caf50);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-primary">
+        <a class="navbar-brand text-white" href="/">Content Moderation</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+               +
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="result-card text-center">
+            <h1 class="text-primary">Weapon Detection Result</h1>
+            {% if image %}
+                <h3>Uploaded Image:</h3>
+                <img src="{{ image }}" alt="Uploaded Image" class="img-fluid mt-3" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 5px;">
+            {% endif %}
+            <h3>Analysis Result:</h3>
+            <p class="result-text">{{ result }}</p>
+            <a href="/" class="btn btn-custom">
+                <i class="fas fa-home"></i> Back to Home
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 Content Moderation App.
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
